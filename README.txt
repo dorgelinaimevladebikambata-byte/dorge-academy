@@ -8,7 +8,7 @@ CONTENU
 
 AVANT PUBLICATION
 1. Ouvre config.js dans un éditeur de texte.
-2. Remplace REMPLACER_PAR_TON_NUMERO par ton numéro WhatsApp au format international.
+2. Numéro WhatsApp: +237 698089504 .
    Exemple de format camerounais (fictif) : 2376XXXXXXXX.
    Ne mets ni +, ni espace, ni tiret.
 3. Vérifie les tarifs, les programmes et les modalités d'accompagnement.
